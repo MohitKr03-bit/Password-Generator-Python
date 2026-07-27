@@ -18,23 +18,23 @@ n_symbols = int(input("How many symbols you want in your password?\n"))
 password_list = []
 
 for i in range(1,n_letters + 1):
-    char = random.choice(letters)
-    password_list = password_list + char
+    choice = random.choice(letters)
+    password_list.append(choice)
 
 for j in range(1,n_numbers +1):
-    num = random.choice(numbers)
-    password_list = password_list + num
+    choice = random.choice(numbers)
+    password_list.append(choice)
 
 for k in range(1,n_symbols + 1):
-    sym = random.choice(symbols)
-    password_list = password_list + sym
+    choice = random.choice(symbols)
+    password_list.append(choice)
 
 print(password_list)
 
 random.shuffle(password_list)
-
 print(password_list)
 
 password = " "
-for i in password_list:
-    password = password + char
+for char in password_list:
+    password += char
+print(password)
